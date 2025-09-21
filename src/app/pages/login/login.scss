@@ -1,0 +1,59 @@
+main {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  animation: fadeInUp 1s ease;
+}
+
+.login-card .form-control {
+  border-radius: 30px;
+  padding-left: 40px;
+}
+
+.login-card .input-group-text {
+  border: none;
+  background: transparent;
+}
+
+.login-card h3 {
+  font-weight: 700;
+  color: #4e73df;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.btn-login {
+  border-radius: 30px;
+  background: #4e73df;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background: #1cc88a;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

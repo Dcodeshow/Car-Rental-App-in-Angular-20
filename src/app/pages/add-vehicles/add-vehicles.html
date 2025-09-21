@@ -1,0 +1,136 @@
+<div class="row justify-content-center align-items-center">
+  <div class="col-6 mb-5 mt-3">
+    <div class="card border-0 rounded-4 shadow-sm overflow-hidden">
+      <!-- Card Header -->
+      <div
+        class="card-header text-white text-center py-3"
+        style="background: linear-gradient(135deg, #11998e, #38ef7d)"
+      >
+        <h4 class="mb-0 fw-bold">
+          <i class="fa-solid fa-car-side me-2"></i> Add / Edit Car
+        </h4>
+      </div>
+
+      <!-- Card Body -->
+      <div class="card-body p-4">
+        <form class="row g-4">
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-car me-1 text-success"></i> Brand
+            </label>
+            <input
+              type="text"
+              class="form-control custom-input"
+              placeholder="Enter Brand"
+              [(ngModel)]="newCarObj.brand"
+              name="brand"
+            />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-clipboard me-1 text-success"></i> Model
+            </label>
+            <input
+              type="text"
+              class="form-control custom-input"
+              placeholder="Enter Model"
+              [(ngModel)]="newCarObj.model"
+              name="model"
+            />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-calendar me-1 text-success"></i> Year
+            </label>
+            <input
+              type="number"
+              class="form-control custom-input"
+              placeholder="Enter Year"
+              [(ngModel)]="newCarObj.year"
+              name="year"
+            />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-palette me-1 text-success"></i> Color
+            </label>
+            <input
+              type="text"
+              class="form-control custom-input"
+              placeholder="Enter Color"
+              [(ngModel)]="newCarObj.color"
+              name="color"
+            />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-dollar-sign me-1 text-success"></i> Daily
+              Rate
+            </label>
+            <input
+              type="number"
+              class="form-control custom-input"
+              placeholder="Enter Daily Rate"
+              [(ngModel)]="newCarObj.dailyRate"
+              name="dailyRate"
+            />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-image me-1 text-success"></i> Car Image
+            </label>
+            <input
+              type="file"
+              class="form-control custom-input"
+              [(ngModel)]="newCarObj.carImage"
+              name="carImage"
+            />
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label fw-semibold">
+              <i class="fa-solid fa-id-card me-1 text-success"></i> Reg No
+            </label>
+            <input
+              type="text"
+              class="form-control custom-input"
+              placeholder="Enter Reg No"
+              [(ngModel)]="newCarObj.regNo"
+              name="regNo"
+            />
+          </div>
+
+          <!-- Buttons full width row -->
+          <div class="col-12 text-center mt-3">
+            @if (newCarObj.carId === 0) {
+            <button
+              type="submit"
+              class="btn btn-success px-4 me-2 action-btn"
+              (click)="onSave()"
+            >
+              <i class="fa-solid fa-floppy-disk"></i> Save
+            </button>
+            } @else {
+            <button
+              type="submit"
+              class="btn btn-warning px-4 me-2 action-btn"
+              (click)="onUpdate()"
+            >
+              <i class="fa-solid fa-pen-to-square"></i> Update
+            </button>
+            }
+
+            <button type="reset" class="btn btn-secondary px-4 action-btn">
+              <i class="fa-solid fa-rotate-left"></i> Reset
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

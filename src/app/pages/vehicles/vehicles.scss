@@ -1,0 +1,29 @@
+/* Row hover effect */
+.table-row-hover:hover {
+  background: #f1f5ff !important;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Smooth action button hover */
+.action-btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Scrollbar styling */
+.table-responsive::-webkit-scrollbar {
+  width: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #c7c7c7;
+  border-radius: 10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

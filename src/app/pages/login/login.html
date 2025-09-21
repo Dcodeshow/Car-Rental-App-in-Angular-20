@@ -1,0 +1,57 @@
+<main>
+  <div class="login-card">
+    <h3><i class="fa fa-user-circle"></i> Admin Login</h3>
+    <form>
+      <!-- Username -->
+      <div class="mb-3 position-relative">
+        <span
+          class="fa fa-user position-absolute"
+          style="
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6c757d;
+          "
+        ></span>
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Username"
+          required
+          name="username"
+          [(ngModel)]="loginObj.username"
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3 position-relative">
+        <span
+          class="fa fa-lock position-absolute"
+          style="
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6c757d;
+          "
+        ></span>
+        <input
+          type="password"
+          class="form-control"
+          placeholder="Password"
+          required
+          name="password"
+          [(ngModel)]="loginObj.password"
+        />
+      </div>
+
+      <!-- Login button -->
+      <button
+        type="button"
+        class="btn btn-login w-100 text-white"
+        (click)="login()"
+      >
+        <i class="fa fa-sign-in"></i> Login
+      </button>
+    </form>
+  </div>
+</main>

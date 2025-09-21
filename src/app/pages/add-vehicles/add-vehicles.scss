@@ -1,0 +1,22 @@
+/* Custom input style */
+.custom-input {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  border: 1px solid #ddd;
+}
+
+.custom-input:focus {
+  border-color: #38ef7d;
+  box-shadow: 0 0 8px rgba(56, 239, 125, 0.4);
+  transform: scale(1.02);
+}
+
+/* Action buttons animation */
+.action-btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
